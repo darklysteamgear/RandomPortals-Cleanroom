@@ -12,7 +12,6 @@ import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonSyntaxException;
 import com.therandomlabs.randomlib.config.Config;
-import com.therandomlabs.randompatches.RandomPatches;
 import com.therandomlabs.randomportals.RandomPortals;
 import com.therandomlabs.randomportals.api.config.FrameSizes;
 import com.therandomlabs.randomportals.api.config.PortalTypes;
@@ -35,19 +34,17 @@ public final class RPOConfig {
 		public static boolean enabled = true;
 
 		@Config.RangeDouble(min = 0.0, max = 1.0)
-		@Config.Property(
-				"The chance that a villager spawns with a vertical End portal frame on " +
-						"their head."
-		)
-		public static double frameHeadVillagerSpawnChance =
-				RandomPatches.IS_DEOBFUSCATED ? 0.5 : 0.01;
 
 		@Config.Property(
 				"Whether players can right click villagers with vertical End portals to " +
 						"put them on their heads."
 		)
 		public static boolean rightClickVillagersToConvertToFrameHeads = true;
-	}
+        @Config.Property(
+                "Spawn chance for villagers with frames on their heads"
+        )
+        public static double frameHeadVillagerSpawnChance = 0.0D;
+    }
 
 	public static final class Misc {
 		@Config.RequiresMCRestart
@@ -63,11 +60,6 @@ public final class RPOConfig {
 	}
 
 	public static final class NetherPortals {
-		@Config.Property(
-				"Whether all entities can cause portal generation when teleported through a " +
-						"portal."
-		)
-		public static boolean allEntitiesCanCausePortalGeneration = RandomPatches.IS_DEOBFUSCATED;
 
 		@Config.RequiresMCRestart
 		@Config.Property("Whether to enable colored portals.")
@@ -142,7 +134,11 @@ public final class RPOConfig {
 				"This must be enabled for custom portal ambient sounds to work."
 		})
 		public static boolean serverSidedAmbientSounds = true;
-	}
+        @Config.Property({
+                "If all entities can cause portals to generate"
+        })
+        public static boolean allEntitiesCanCausePortalGeneration = false;
+    }
 
 	@Config.Category("Options related to features that only work client-side.")
 	public static final Client client = null;

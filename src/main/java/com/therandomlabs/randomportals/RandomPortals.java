@@ -30,7 +30,7 @@ public final class RandomPortals {
 	public static final String VERSION = "@VERSION@";
 	public static final String ACCEPTED_MINECRAFT_VERSIONS = "[1.12.2,1.13)";
 	public static final String DEPENDENCIES =
-			"required-after:randompatches@[1.12.2-1.15.0.0,);before:movingworld";
+			"before:movingworld";
 	public static final String GUI_FACTORY =
 			"com.therandomlabs.randomportals.config.RPOGuiConfigFactory";
 	public static final String UPDATE_JSON =

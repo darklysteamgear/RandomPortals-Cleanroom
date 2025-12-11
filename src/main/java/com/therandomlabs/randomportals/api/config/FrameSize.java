@@ -2,7 +2,6 @@ package com.therandomlabs.randomportals.api.config;
 
 import java.util.Locale;
 import java.util.function.Function;
-import com.therandomlabs.randompatches.RandomPatches;
 import com.therandomlabs.randomportals.api.frame.FrameType;
 
 public final class FrameSize {
@@ -12,17 +11,11 @@ public final class FrameSize {
 	public int maxHeight;
 
 	public FrameSize() {
-		if (RandomPatches.IS_DEOBFUSCATED) {
-			minWidth = 3;
-			maxWidth = Integer.MAX_VALUE;
-			minHeight = 3;
-			maxHeight = Integer.MAX_VALUE;
-		} else {
+
 			minWidth = 3;
 			maxWidth = 30;
 			minHeight = 3;
 			maxHeight = 30;
-		}
 	}
 
 	public FrameSize(int minWidth, int maxWidth, int minHeight, int maxHeight) {

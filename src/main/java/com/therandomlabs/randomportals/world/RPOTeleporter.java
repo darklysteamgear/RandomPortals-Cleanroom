@@ -203,7 +203,7 @@ public class RPOTeleporter extends Teleporter {
 
 				destinationCoordinateCache.put(
 						entityChunkPos,
-						new Teleporter.PortalPosition(portalPos, world.getTotalWorldTime())
+						new PortalPosition(portalPos, world.getTotalWorldTime())
 				);
 			} else {
 				portalPos = cachedPos;
