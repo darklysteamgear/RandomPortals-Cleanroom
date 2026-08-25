@@ -1,18 +1,18 @@
 [
-	{
-		"mod_id": "randomportals",
-		"mod_name": "RandomPortals",
-		"mod_description": "Brings vertical End portals and lateral Nether portals to Minecraft.",
-		"mod_version": "penis",
-		"version": "penisss",
-		"mod_url": "https://minecraft.curseforge.com/projects/randomportals",
-		"mod_update_json": "https://raw.githubusercontent.com/TheRandomLabs/RandomPortals/misc/versions.json",
-		"mod_authors": [
-			"TheRandomLabs"
-		],
-		"mod_credits": "BadCodr for providing suggestions and finding bugs.",
-		"mod_logo_path": "assets/randomportals/logo.png",
-		"mixin_refmap": [],
-		"mixin_package": []
-	}
+  {
+    "modid": "randomportals",
+    "name": "RandomPortals",
+    "description": "Brings vertical End portals and lateral Nether portals to Minecraft.",
+    "version": "0.1.0",
+    "mcversion": "1.12.2",
+    "url": "https://minecraft.curseforge.com/projects/randomportals",
+    "updateJSON": "https://raw.githubusercontent.com/TheRandomLabs/RandomPortals/misc/versions.json",
+    "authorList": [
+      "TheRandomLabs"
+    ],
+    "credits": "BadCodr for providing suggestions and finding bugs.",
+    "logoFile": "assets/randomportals/logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
 ]
